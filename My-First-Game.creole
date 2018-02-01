@@ -1,4 +1,29 @@
 Welcome to the Bunden-Forudsaetning1-Et-spil wiki!
 
+jeg starter med at gennemgår Almas Tutorials.
+
+her finder vi vores FXGL Jar fil som er et modul til spil.
 [Jar FXGL](https://github.com/AlmasB/FXGL/releases)
+
+29/12 
+begyndt jeg og importerede Almas FXGL pakke så jeg kunne begynde og lave hans 
+Tutorials her fandt jeg ud af jeg ville lave et spil hvor man indfanger Coins
+jeg fjernet 1 billede fra spillet og ændre Coins.
+jeg begyndt og lave opsætte af min Github og intellij.
+hvor jeg lave mit projekt, wiki og Readme.
+
+30/12 
+begyndte jeg og ændre i hans Tutorials så jeg begyndt og forme mit spil.
+jeg ændre billede og tilføjeret nogle flere Coins.
+
+31/12
+havde jeg en snak med min underviser for at få lidt hjælp til noget kodning.
+da jeg skulle have mine coin random lagt ind i mit spil. fik lavet så den selv
+ligger forskellige farver på.
+
+01/02
+Begynder jeg og lave min wiki med tekst og har tilføjet noget til min Readme.
+
+31/12
+
 
