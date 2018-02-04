@@ -27,4 +27,6 @@ Begynder jeg og lave min wiki med tekst og har tilføjet noget til min Readme.
 **02/02 **
 har sat mig ind i hvordan jeg bygger min jar fil og tilføjet nogle flere coins.
 
+**04/02**
 
+fik enlige min jar fil til og virke.
