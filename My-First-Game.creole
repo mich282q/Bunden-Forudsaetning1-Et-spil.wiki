@@ -12,6 +12,9 @@ s = Move Down
 d = Move Right
 f = Play Sound
 
+Licens
+Open Source! For brug af AlmasB's [[http://almasb.github.io/FXGL/|FXGL]] version af Java FX, klik her eller se hans [[https://github.com/AlmasB/FXGL/wiki|Wiki]] vdr. licens. For vores vedkommende, er I velkomne til at kopiere, bruge alt, dele af eller intet af koden, til spil, distribuition og videreudvikling.
+
 **29/12** 
 begyndt jeg og importerede Almas FXGL pakke så jeg kunne begynde og lave hans 
 Tutorials her fandt jeg ud af jeg ville lave et spil hvor man indfanger Coins
