@@ -40,3 +40,7 @@ har sat mig ind i hvordan jeg bygger min jar fil og tilføjet nogle flere coins.
 **04/02**
 
 fik enlige min jar fil til og virke.
+
+**14/02**
+
+fik muren og popup til og virke med hjælp 
