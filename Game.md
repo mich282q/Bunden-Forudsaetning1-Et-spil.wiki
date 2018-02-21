@@ -5,6 +5,7 @@ jeg starter med at gennemgår Almas Tutorials.
 her finder vi vores FXGL Jar fil som er et modul til spil. [Jar FXGL](https://github.com/AlmasB/FXGL/releases)
 
 For at spille skal du bruge 
+
 w = Move Up 
 a = Move Left 
 s = Move Down 
